@@ -1,11 +1,11 @@
-"""Just Not the Man Holding Me — a one-line excuse from an alarm clock.
+"""Mrs. Patel and the Sock Drawer — a one-line excuse from an alarm clock.
 
 Writes the entry line to $MAKEFUN_OUTPUT_DIR/entry.txt.
 """
 
 import os
 
-LINE = "Note from the clock: I woke the neighbours, the dog and a car alarm — just not the man holding me."
+LINE = "Please excuse Daniel: I rang at 6:40 until Mrs. Patel in 4B banged the wall with a broom, her baby joined in, and he put me in the sock drawer."
 
 
 def _output_dir():
